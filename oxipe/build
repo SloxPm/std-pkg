@@ -1,2 +1,3 @@
 cargo build --release
+mkdir bin/
 mv target/release/oxipe bin/oxipe
